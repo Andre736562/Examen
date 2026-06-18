@@ -1,0 +1,280 @@
+
+   /*ESTILOS GENERALES Y CONFIGURACIÓN DE PÁGINA*/
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f4f7f6; 
+  color: #2d3748; 
+  margin: 0;
+  padding: 40px 15px;
+  line-height: 1.6;
+}
+
+/* Contenedor principal estilo tarjeta flotante */
+.pagina {
+  max-width: 900px;
+  margin: 0 auto;
+  background-color: #ffffff; 
+  border: none;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(166, 173, 201, 0.25); 
+  overflow: hidden;
+}
+
+
+   /*ENCABEZADO LLAMATIVO Y ENÉRGICO*/
+  
+.encabezado {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); 
+  text-align: center;
+  padding: 45px 30px;
+}
+
+.encabezado h1 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.subtitulo {
+  margin: 10px 0 0 0;
+  color: #e0d5f5; 
+  font-size: 14px;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+   /*NOTIFICACIONES Y MENSAJES (MÁXIMA VISIBILIDAD)*/
+  
+#mensaje {
+  padding: 0 35px;
+}
+
+#mensaje p {
+  margin: 25px 0 0 0;
+  padding: 14px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+}
+
+.error {
+  background-color: #fff5f5;
+  color: #c53030;
+  border: 1px solid #fed7d7;
+  border-left: 6px solid #e53e3e;
+}
+
+.exito {
+  background-color: #f0fff4;
+  color: #22543d;
+  border: 1px solid #c6f6d5;
+  border-left: 6px solid #38a169;
+}
+
+
+   /*SECCIONES INTERNAS*/
+  
+.contenido {
+  padding: 10px 35px 35px 35px;
+}
+
+.seccion {
+  padding: 30px 0;
+  border-bottom: 2px solid #edf2f7; 
+}
+
+.seccion:last-child {
+  border-bottom: none;
+}
+
+h2 {
+  color: #4a5568; 
+  margin-top: 0;
+  margin-bottom: 22px;
+  font-size: 20px;
+  font-weight: 700;
+}
+
+h3 {
+  color: #718096;
+  margin-top: 25px;
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+  /* ELEMENTOS DE FORMULARIO (CAMPOS Y BOTONES)*/
+  
+label {
+  display: block;
+  margin-top: 15px;
+  margin-bottom: 6px;
+  font-weight: 600;
+  font-size: 14px;
+  color: #4a5568;
+}
+
+input[type="text"],
+input[type="number"],
+select {
+  width: 100%;
+  padding: 12px 14px;
+  box-sizing: border-box;
+  background-color: #f7fafc; 
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  color: #2d3748;
+  font-size: 14px;
+  transition: all 0.2s ease;
+}
+
+/* Foco interactivo */
+input:focus,
+select:focus {
+  outline: none;
+  border-color: #667eea; 
+  background-color: #ffffff;
+  box-shadow: 0 0 0 4px rgba(102, 126, 234, 0.15);
+}
+
+/* Botones con color activo y vivo  */
+button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 13px 24px;
+  background: linear-gradient(135deg, #38a169 0%, #2f855a 100%); /* Verde enérgico */
+  color: #ffffff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 12px rgba(56, 161, 105, 0.2);
+  transition: all 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 15px rgba(56, 161, 105, 0.3);
+  filter: brightness(1.05);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+
+   /*VISUALIZACIÓN DE NODOS Y TABLA DE CONEXIONES*/
+  
+/* Lista de Nodos como píldoras modernas y visibles */
+ul#listaNodos {
+  list-style-type: none;
+  padding-left: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+ul#listaNodos li {
+  background-color: #edf2f7;
+  color: #2b6cb0; 
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-size: 14px;
+  font-weight: 600;
+  border: 1px solid #e2e8f0;
+}
+
+/* Tabla Estilo Minimalista y Limpio */
+table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+  margin-top: 15px;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 14px;
+}
+
+th {
+  background-color: #edf2f7;
+  color: #4a5568;
+  font-weight: 700;
+  border-bottom: 2px solid #e2e8f0;
+}
+
+td {
+  border-bottom: 1px solid #edf2f7;
+  color: #4a5568;
+  background-color: #ffffff;
+}
+
+tr:last-child td {
+  border-bottom: none;
+}
+
+/* Filas alternas */
+tbody tr:nth-child(even) td {
+  background-color: #f7fafc;
+}
+
+.vacio {
+  color: #a0aec0;
+  font-style: italic;
+}
+
+   /*RESULTADOS DE LA MEJOR RUTA*/
+
+#resultadoRuta {
+  margin-top: 25px;
+}
+
+.ruta {
+  border: 2px solid #e2e8f0;
+  background-color: #f7fafc;
+  border-radius: 10px;
+  padding: 18px 22px;
+  margin-bottom: 15px;
+}
+
+/* Resaltado de la ruta ganadora */
+.mejor-ruta {
+  background: linear-gradient(135deg, #ebf8ff 0%, #ffffff 100%); 
+  border: 2px solid #3182ce; /* Borde azul marcado */
+  box-shadow: 0 4px 15px rgba(49, 130, 206, 0.15);
+}
+
+.mejor-ruta p strong {
+  color: #2b6cb0;
+  font-size: 16px;
+}
+
+
+   /*PIE DE PÁGINA*/
+  
+.pie {
+  border-top: 2px solid #edf2f7;
+  text-align: center;
+  padding: 22px 30px;
+  background-color: #fafafa;
+}
+
+.pie p {
+  margin: 0;
+  font-size: 13px;
+  color: #718096;
+  font-weight: 500;
+}
